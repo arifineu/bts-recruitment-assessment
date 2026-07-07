@@ -9,7 +9,7 @@
       <li>
         <button
           type="button"
-          class="inline-flex h-9 items-center gap-1 rounded-lg px-3 text-sm font-medium text-slate-700 ring-1 ring-inset ring-slate-300 transition hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
+          class="inline-flex h-9 items-center gap-1 rounded-lg px-3 text-sm font-medium text-slate-700 ring-1 ring-inset ring-slate-300 transition hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
           :disabled="page <= 1"
           aria-label="Previous page"
           @click="go(page - 1)"
@@ -28,7 +28,7 @@
         <button
           v-else
           type="button"
-          class="inline-flex h-9 min-w-9 items-center justify-center rounded-lg px-3 text-sm font-medium transition focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-1"
+          class="inline-flex h-9 min-w-9 items-center justify-center rounded-lg px-3 text-sm font-medium transition focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-1 cursor-pointer"
           :class="
             item.page === page
               ? 'bg-brand-600 text-white'
@@ -42,7 +42,7 @@
       <li>
         <button
           type="button"
-          class="inline-flex h-9 items-center gap-1 rounded-lg px-3 text-sm font-medium text-slate-700 ring-1 ring-inset ring-slate-300 transition hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
+          class="inline-flex h-9 items-center gap-1 rounded-lg px-3 text-sm font-medium text-slate-700 ring-1 ring-inset ring-slate-300 transition hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
           :disabled="page >= totalPages"
           aria-label="Next page"
           @click="go(page + 1)"
