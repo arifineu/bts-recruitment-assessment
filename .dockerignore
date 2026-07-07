@@ -1,0 +1,17 @@
+node_modules
+.nuxt
+.output
+.data
+.nitro
+.cache
+dist
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+.dockerignore
+*.log
+.env
+.env.*
+!.env.example
+README.md
