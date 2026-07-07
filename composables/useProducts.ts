@@ -52,5 +52,9 @@ export function useProducts() {
     return api.post<Category>('/categories', payload)
   }
 
-  return { fetchProducts, fetchCategories, createProduct, createCategory }
+  function deleteProduct(id: number) {
+    return api.delete<{ isDelete: boolean }>(`/products/${id}`)
+  }
+
+  return { fetchProducts, fetchCategories, createProduct, createCategory, deleteProduct }
 }

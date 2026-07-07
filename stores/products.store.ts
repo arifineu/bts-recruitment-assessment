@@ -50,6 +50,18 @@ export const useProductsStore = defineStore('products', {
       this.total += 1
     },
 
+    removeProductLocal(id: number) {
+      const existed = this.items.some((p) => p.id === id)
+      this.items = this.items.filter((p) => p.id !== id)
+      if (existed) this.total = Math.max(0, this.total - 1)
+    },
+
+    async deleteProduct(id: number) {
+      const { deleteProduct } = useProducts()
+      await deleteProduct(id)
+      this.removeProductLocal(id)
+    },
+
     setCategories(categories: Category[]) {
       this.categories = categories
       this.categoriesStatus = 'ready'
